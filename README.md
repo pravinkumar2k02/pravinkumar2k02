@@ -8,6 +8,8 @@ I'm a Software Engineer II at Accenture with 3+ years of experience across DevOp
 
 🟢 **Open to new opportunities** in DevOps and cloud engineering
 
+<a href="https://pravinkumar-p.netlify.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_View_my_portfolio-7C3AED?style=for-the-badge" alt="View my portfolio"></a>
+
 ## 💼 What I do
 
 - Troubleshoot and optimise AWS data-processing pipelines using S3, EMR, Hadoop and PySpark
