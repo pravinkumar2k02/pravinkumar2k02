@@ -50,11 +50,21 @@ I'm a Software Engineer II at Accenture with 3+ years of experience across DevOp
 
 ## 🚀 Featured projects
 
-### 📁 [DriveMount](https://github.com/pravinkumar2k02/DriveMount)
+### 🖥️ [NovaDroid](https://github.com/pravinkumar2k02/NovaDroid)
 
-An Android app that makes Google Drive appear as a native storage location, so other apps can open its files from the system file picker.
+A portable Android emulator for Windows that runs from a folder, with no installer. It adds its own interface, input handling and app management on top of Google's open-source Android Emulator engine. *Pre-release.*
 
-`Kotlin` `DocumentsProvider` `Storage Access Framework`
+`C#` `Avalonia` `Android Emulator`
+
+### 💬 [Kithline](https://github.com/pravinkumar2k02/Kithline)
+
+Private messaging, file sharing and calls for Android through a server you run yourself.
+
+- End-to-end encrypted with Signal's libsignal
+- Audio and video calls over WebRTC
+- Early pre-release, not yet security audited
+
+`Kotlin` `libsignal` `WebRTC`
 
 ### 📺 [LocalStream](https://github.com/pravinkumar2k02/LocalStream)
 
